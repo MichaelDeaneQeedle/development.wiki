@@ -1,0 +1,1 @@
+I write about business, tech, and AI on my site at [https://www.qeedle.com/](https://www.qeedle.com/)
